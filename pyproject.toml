@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-data-prep-hweb"
+version = "0.1.0"
+description = "Prepare tabular and text datasets for AI/ML workflows: cleaning, dedupe, splits, scaling, JSONL export and LLM prompt templates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "codebyhweb" }]
+keywords = ["ai", "ml", "data-preparation", "jsonl", "llm", "text-cleaning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+aidataprep = "aidataprep.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["aidataprep*"]
